@@ -1,3 +1,4 @@
 from django.contrib import admin
+from .models import Comment, Follow, Group, Post
 
-# Register your models here.
+admin.site.register((Post, Comment, Group, Follow))
